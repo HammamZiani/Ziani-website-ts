@@ -1,4 +1,5 @@
 import { useState, Suspense, lazy, useEffect, useMemo } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { TopBar } from "@/components/TopBar";
 import Loader from "./components/Loader";
 import Lenis from "lenis";
@@ -107,6 +108,7 @@ export default function App() {
           <Booking selectedFormulaId={selectedFormulaId} />
         </Suspense>
       </main>
+      <Analytics />
     </>
   );
 }
